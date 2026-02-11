@@ -1,0 +1,184 @@
+* {
+    box-sizing: border-box;
+    font-family: "Segoe UI", sans-serif;
+}
+
+body {
+    margin: 0;
+    background: linear-gradient(135deg, #8eaaf7, #7fd1f1);
+    min-height: 100vh;
+}
+
+/* Header */
+header {
+    text-align: center;
+    padding: 22px;
+    font-size: 40px;
+    color: white;
+    font-weight: bold;
+    letter-spacing: 1px;
+    text-shadow: 0 3px 8px rgba(0,0,0,0.2);
+}
+
+/* Layout */
+.container {
+    width: 90%;
+    margin: auto;
+}
+
+.top-section {
+    display: flex;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+/* Cards */
+.card {
+    background: rgba(255,255,255,0.95);
+    backdrop-filter: blur(8px);
+    border-radius: 16px;
+    padding: 22px;
+    flex: 1;
+    box-shadow: 0 15px 35px rgba(0,0,0,0.15);
+    transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 20px 45px rgba(0,0,0,0.2);
+}
+
+.card h2 {
+    color: #5a67d8;
+}
+
+.full {
+    margin-top: 20px;
+}
+
+/* Form elements */
+label {
+    display: block;
+    margin-top: 10px;
+    font-weight: 600;
+}
+
+input, select, textarea {
+    width: 100%;
+    padding: 10px;
+    margin-top: 6px;
+    border-radius: 8px;
+    border: 1px solid #d0d5ff;
+    transition: 0.2s;
+}
+
+input:focus, select:focus, textarea:focus {
+    outline: none;
+    border-color: #6a74e6;
+    box-shadow: 0 0 6px rgba(106,116,230,0.4);
+}
+
+textarea {
+    height: 80px;
+}
+
+/* Buttons */
+.primary-btn {
+    margin-top: 15px;
+    width: 100%;
+    background: linear-gradient(to right, #6a74e6, #7a52b3);
+    color: white;
+    border: none;
+    padding: 12px;
+    border-radius: 10px;
+    cursor: pointer;
+    font-weight: bold;
+    transition: 0.25s;
+}
+
+.primary-btn:hover {
+    transform: scale(1.03);
+    box-shadow: 0 6px 18px rgba(0,0,0,0.2);
+}
+
+.btn-group {
+    display: flex;
+    gap: 10px;
+    margin-bottom: 15px;
+}
+
+.btn-group button {
+    flex: 1;
+    background: linear-gradient(to right, #6a74e6, #7a52b3);
+    color: white;
+    border: none;
+    padding: 10px;
+    border-radius: 10px;
+    cursor: pointer;
+    font-weight: bold;
+    transition: 0.25s;
+}
+
+.btn-group button:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 5px 14px rgba(0,0,0,0.2);
+}
+
+/* Event cards */
+.event-card {
+    background: linear-gradient(135deg, #eef2ff, #e3e9ff);
+    border-radius: 12px;
+    padding: 16px;
+    margin-bottom: 12px;
+    position: relative;
+    box-shadow: 0 6px 14px rgba(0,0,0,0.1);
+    transition: 0.25s;
+}
+
+.event-card:hover {
+    transform: scale(1.02);
+}
+
+.event-card h3 {
+    margin: 0 0 5px 0;
+}
+
+.badge {
+    display: inline-block;
+    background: #5a67d8;
+    color: white;
+    padding: 4px 10px;
+    border-radius: 14px;
+    font-size: 12px;
+    margin-top: 6px;
+}
+
+/* Delete button */
+.delete {
+    position: absolute;
+    top: 8px;
+    right: 8px;
+    background: #ff4d4d;
+    color: white;
+    border-radius: 50%;
+    width: 24px;
+    height: 24px;
+    text-align: center;
+    cursor: pointer;
+    font-weight: bold;
+    transition: 0.2s;
+}
+
+.delete:hover {
+    transform: scale(1.1);
+    background: #e60000;
+}
+
+/* Demo section */
+.demo-box {
+    background: #f5f7fb;
+    padding: 18px;
+    border-radius: 12px;
+    text-align: center;
+    font-size: 18px;
+}
